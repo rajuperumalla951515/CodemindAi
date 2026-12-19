@@ -1,9 +1,9 @@
-When you add persistent memory to an LLM code reviewer, how do you prove it actually helps instead of guessing?
+Adding persistent memory to an LLM code reviewer is easy until you try to verify what actually improved.
 
-While building CodeMind AI (FastAPI, PostgreSQL, Ruff, Bandit, Groq, and Hindsight), I built a replay harness that runs two passes over identical code and static-analysis evidence: Mode A (stateless) vs. Mode B (with Hindsight workspace memory).
+While building CodeMind AI (FastAPI, PostgreSQL, Ruff, Bandit, Groq, and Hindsight), I added a side-by-side Memory Replay Lab that freezes the code, static evidence, model, and temperature, then diffs a stateless Mode A pass against a memory-enabled Mode B pass.
 
-Building that diff exposed real engineering traps: 26 raw recalled memories blowing past an 8,000 TPM limit (solved by compacting to 10 items/320 chars), LLM self-attribution errors on `source_type`, and Windows Bandit cache locks.
+Running real replays uncovered traps unit tests missed: 26 raw recalled memories triggering an HTTP 413 TPM failure (fixed by compacting to 10 items / 320 chars), exact-title diff splitting, and LLM self-attribution errors on `source_type`.
 
-Read the full engineering breakdown, code snippets, and lessons learned here: [INSERT_ARTICLE_URL]
+Full technical write-up and code snippets: [INSERT_ARTICLE_URL]
 
-#SoftwareEngineering #CodeReview #FastAPI #PostgreSQL #AgentMemory
+#SoftwareEngineering #Python #FastAPI #CodeReview #AgentMemory
