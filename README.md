@@ -2,9 +2,9 @@
 
 **Every Code Review Makes the Next One Smarter.**
 
-[![Watch CodeMind AI Demo Video](docs/assets/codemind-demo-thumbnail.png)](docs/assets/codemind-demo.mp4)
+[![CodeMind AI Demo Walkthrough](docs/assets/codemind-demo-preview.gif)](https://github.com/rajuperumalla951515/CodemindAi/raw/main/docs/assets/codemind-demo.mp4)
 
-> Click the preview above to watch the full **4m 20s CodeMind AI demo** ([`docs/assets/codemind-demo.mp4`](docs/assets/codemind-demo.mp4), 5.0 MB).
+> Animated preview of the full **4m 20s CodeMind AI demo**. Click the preview above (or [here](https://github.com/rajuperumalla951515/CodemindAi/raw/main/docs/assets/codemind-demo.mp4)) to download/watch the full MP4 with audio (5.0 MB).
 
 ## 1. Problem Statement
 
@@ -155,9 +155,10 @@ python ../scripts/run_benchmark.py
 
 ## 12. Demo Video
 
-[![Watch CodeMind AI Demo Video](docs/assets/codemind-demo-thumbnail.png)](docs/assets/codemind-demo.mp4)
+[![Watch CodeMind AI Demo Video](docs/assets/codemind-demo-thumbnail.png)](https://github.com/rajuperumalla951515/CodemindAi/raw/main/docs/assets/codemind-demo.mp4)
 
-- **Watch Demo Video (4m 20s, 1280×680, 5.0 MB):** [docs/assets/codemind-demo.mp4](docs/assets/codemind-demo.mp4) *(compressed web-ready copy of `Project Video.mp4`)*
+- **Full Demo Video with Audio (4m 20s, 1280×680, 5.0 MB):** [Download / Watch MP4](https://github.com/rajuperumalla951515/CodemindAi/raw/main/docs/assets/codemind-demo.mp4)
+- **Animated Walkthrough Preview:** [docs/assets/codemind-demo-preview.gif](docs/assets/codemind-demo-preview.gif)
 - **Production Script & Storyboard:** [docs/demo-video-script.md](docs/demo-video-script.md)
 
 ## 13. Team Member Credits
