@@ -2,6 +2,10 @@
 
 **Every Code Review Makes the Next One Smarter.**
 
+[![Watch CodeMind AI Demo Video](docs/assets/codemind-demo-thumbnail.png)](docs/assets/codemind-demo.mp4)
+
+> Click the preview above to watch the full **4m 20s CodeMind AI demo** ([`docs/assets/codemind-demo.mp4`](docs/assets/codemind-demo.mp4), 5.0 MB).
+
 ## 1. Problem Statement
 
 Software engineering teams repeatedly hit the same coding mistakes, inconsistent review standards, and recurring security vulnerabilities. Generic AI code-review tools inspect submitted code in isolation—they do not remember a team's past engineering decisions, accepted review lessons, rejected suggestions, or verified fixes. As a result:
@@ -151,8 +155,10 @@ python ../scripts/run_benchmark.py
 
 ## 12. Demo Video
 
-- Demo Video Link: `[PLACEHOLDER — Insert final recorded video URL after recording]`
-- Production Script & Storyboard: [docs/demo-video-script.md](docs/demo-video-script.md)
+[![Watch CodeMind AI Demo Video](docs/assets/codemind-demo-thumbnail.png)](docs/assets/codemind-demo.mp4)
+
+- **Watch Demo Video (4m 20s, 1280×680, 5.0 MB):** [docs/assets/codemind-demo.mp4](docs/assets/codemind-demo.mp4) *(compressed web-ready copy of `Project Video.mp4`)*
+- **Production Script & Storyboard:** [docs/demo-video-script.md](docs/demo-video-script.md)
 
 ## 13. Team Member Credits
 

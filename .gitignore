@@ -33,3 +33,6 @@ frontend/.vite/
 Thumbs.db
 .vscode/
 .idea/
+
+# Raw oversized local recording (>100 MB GitHub limit); compressed copy lives in docs/assets/
+Project Video.mp4
